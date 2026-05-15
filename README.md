@@ -1,0 +1,1 @@
+This is an ideation of what an Explore tab could look like, aka an improved "Success Kit" tab that rganizes Noom's tools, articles, workouts, and meditations by user intent so content is actually findable.
