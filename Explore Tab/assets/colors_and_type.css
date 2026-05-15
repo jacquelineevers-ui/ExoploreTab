@@ -1,0 +1,266 @@
+/* ------------------------------------------------------------------
+   Noom Design System — Colors, Type, Spacing
+   Sourced from coach-ios NeoUI theme "neo-compass"
+   (SubPackages/NeoUI/Sources/NeoUI/Themes/JSON/theme.neo-compass.json)
+   ------------------------------------------------------------------ */
+
+/* ---------- Fonts (loaded locally) ---------- */
+@font-face {
+  font-family: "Untitled Sans";
+  src: url("fonts/UntitledSans-Regular.otf") format("opentype");
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Untitled Sans";
+  src: url("fonts/UntitledSans-RegularItalic.otf") format("opentype");
+  font-weight: 400; font-style: italic; font-display: swap;
+}
+@font-face {
+  font-family: "Untitled Sans";
+  src: url("fonts/UntitledSans-Medium.otf") format("opentype");
+  font-weight: 500; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Untitled Sans";
+  src: url("fonts/UntitledSans-Bold.otf") format("opentype");
+  font-weight: 700; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Untitled Sans";
+  src: url("fonts/UntitledSans-Black.otf") format("opentype");
+  font-weight: 900; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Untitled Sans";
+  src: url("fonts/UntitledSans-Light.otf") format("opentype");
+  font-weight: 300; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Untitled Serif";
+  src: url("fonts/UntitledSerif-Regular.otf") format("opentype");
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Untitled Serif";
+  src: url("fonts/UntitledSerif-RegularItalic.otf") format("opentype");
+  font-weight: 400; font-style: italic; font-display: swap;
+}
+@font-face {
+  font-family: "Untitled Serif";
+  src: url("fonts/UntitledSerif-Medium.otf") format("opentype");
+  font-weight: 500; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Untitled Serif";
+  src: url("fonts/UntitledSerif-Bold.otf") format("opentype");
+  font-weight: 700; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Brown LL";
+  src: url("fonts/BrownLL-Regular.otf") format("opentype");
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Brown LL";
+  src: url("fonts/BrownLL-Medium.otf") format("opentype");
+  font-weight: 500; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Brown LL";
+  src: url("fonts/BrownLL-Bold.otf") format("opentype");
+  font-weight: 700; font-style: normal; font-display: swap;
+}
+
+:root {
+  /* ---------- Base palette (brand hex, from neo-compass) ---------- */
+
+  /* Blue family — Lagoon is the PRIMARY accent */
+  --noom-blackberry: #10262e;
+  --noom-blueberry: #15333d;
+  --noom-blueberry-light: #1d3a44;
+  --noom-denim: #2457c5;           /* RESTRICTED: legal/disclaimer links on web signup only */
+  --noom-lagoon: #05727a;          /* primary accent */
+  --noom-lagoon-shade-1: #045b62;
+  --noom-lagoon-tint-1: #378e95;
+  --noom-sky: #b4e0d8;
+  --noom-sky-light: #dcf5f0;
+  --noom-stream: #6cc1b6;
+
+  /* Green family */
+  --noom-avocado: #799f2d;
+  --noom-kale: #316700;
+  --noom-mint: #c8e3b1;
+  --noom-mint-light: #e3f1d8;
+  --noom-pine: #2b4010;
+  --noom-sprout: #a9d15a;
+
+  /* Greyscale */
+  --noom-black: #191717;           /* primary text */
+  --noom-gray-1: #dedede;
+  --noom-gray-2: #aaaaaa;
+  --noom-gray-3: #666666;
+  --noom-gray-4: #444444;
+  --noom-light-gray: #f4f4f4;
+  --noom-off-white: #f6f4ee;
+  --noom-white: #ffffff;
+
+  /* Red family — Tarocco is the BRAND RED, use sparingly */
+  --noom-berry: #a82f67;
+  --noom-blossom: #f2aacd;
+  --noom-cherry: #5f110e;
+  --noom-cinnamon: #aa3521;
+  --noom-conch: #ebccd9;
+  --noom-papaya: #ff774b;
+  --noom-plum: #671d48;
+  --noom-pumpkin: #c05100;
+  --noom-salmon: #f4beae;
+  --noom-tarocco: #fb513b;         /* brand red — sparing use */
+  --noom-tarocco-shade-1: #c9412f;
+  --noom-tarocco-tint-1: #fc7462;
+
+  /* Yellow family */
+  --noom-gold: #ad925e;
+  --noom-gold-dark: #8a7347;
+  --noom-gold-light: #eed39d;
+  --noom-highlighter: #fff5d8;
+  --noom-sand-1: #e4dece;
+  --noom-sand-2: #d3c9b4;
+  --noom-sunflower: #f6cf03;
+  --noom-yolk: #eaaf00;
+
+  /* ---------- Semantic tokens ---------- */
+
+  /* Typography */
+  --fg-primary: var(--noom-black);
+  --fg-secondary: var(--noom-gray-4);
+  --fg-tertiary: var(--noom-gray-3);
+  --fg-faded: var(--noom-gray-2);
+  --fg-link: var(--noom-lagoon);
+  --fg-on-brand: var(--noom-white);
+
+  /* Surface */
+  --surface-bg: var(--noom-white);
+  --surface-bg-secondary: var(--noom-light-gray);
+  --surface-bg-offwhite: var(--noom-off-white);
+  --surface-primary: var(--noom-lagoon);
+  --surface-primary-pressed: var(--noom-lagoon-shade-1);
+  --surface-primary-selected: var(--noom-blueberry-light);
+  --surface-brand: var(--noom-tarocco);
+  --surface-brand-pressed: var(--noom-tarocco-shade-1);
+  --surface-tertiary: var(--noom-light-gray);
+  --surface-disabled: var(--noom-gray-2);
+  --surface-scrim: rgba(0,0,0,0.4);
+
+  /* Border */
+  --border-secondary: var(--noom-black);
+  --border-tertiary-pressed: var(--noom-lagoon);
+  --border-hairline: rgba(25,23,23,0.08);
+
+  /* ---------- Type ramp (neo-compass font tokens) ---------- */
+  --font-serif: "Untitled Serif", "Source Serif Pro", Georgia, serif;
+  --font-sans:  "Untitled Sans", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --font-accent:"Brown LL", "Untitled Sans", -apple-system, sans-serif;
+
+  /* Headline scale (Untitled Serif) */
+  --headline-2xl-size: 64px;  --headline-2xl-line: 60px;
+  --headline-xl-size:  56px;  --headline-xl-line:  58px;
+  --headline-lg-size:  40px;  --headline-lg-line:  48px;
+  --headline-md-size:  32px;  --headline-md-line:  36px;
+  --headline-sm-size:  28px;  --headline-sm-line:  34px;
+  --headline-xs-size:  24px;  --headline-xs-line:  30px;
+  --headline-2xs-size: 20px;  --headline-2xs-line: 26px;
+
+  /* Paragraph scale (Untitled Sans) */
+  --paragraph-xl-size: 24px;  --paragraph-xl-line: 32px;
+  --paragraph-lg-size: 18px;  --paragraph-lg-line: 26px;
+  --paragraph-md-size: 16px;  --paragraph-md-line: 24px;
+  --paragraph-sm-size: 14px;  --paragraph-sm-line: 22px;
+  --paragraph-xs-size: 12px;  --paragraph-xs-line: 18px;
+
+  /* Accent scale (Brown LL — labels, eyebrows, tags — NOT display) */
+  --accent-lg-size: 16px;  --accent-lg-line: 24px;
+  --accent-md-size: 14px;  --accent-md-line: 22px;
+  --accent-sm-size: 12px;  --accent-sm-line: 18px;
+  --accent-xs-size: 10px;  --accent-xs-line: 14px;
+
+  /* ---------- Spacing ---------- */
+  --space-half: 2px;
+  --space-1x: 4px;
+  --space-2x: 8px;
+  --space-3x: 12px;
+  --space-4x: 16px;   /* default gutter */
+  --space-6x: 24px;
+  --space-8x: 32px;
+  --space-10x: 40px;
+
+  /* ---------- Radius ---------- */
+  --radius-00: 0px;
+  --radius-02: 2px;
+  --radius-04: 4px;
+  --radius-08: 8px;
+  --radius-12: 12px;
+  --radius-16: 16px;   /* default card */
+  --radius-24: 24px;   /* sheet / large card */
+  --radius-32: 32px;
+  --radius-40: 40px;
+  --radius-56: 56px;
+  --radius-pill: 999px;
+
+  /* ---------- Borders ---------- */
+  --border-weak: 0.5px;
+  --border-normal: 1px;
+  --border-strong: 2px;
+
+  /* ---------- Icon sizes ---------- */
+  --icon-micro: 16px;
+  --icon-mini: 20px;
+  --icon-regular: 24px;
+  --icon-large: 32px;
+  --icon-task: 48px;
+
+  /* ---------- Shadow ---------- */
+  /* neo shadow — two-layer soft drop for cards/sheets */
+  --shadow-neo:
+    0 0 4px rgba(0,0,0,0.05),
+    1px 2px 6px rgba(0,0,0,0.07);
+  --shadow-card: 0 1px 2px rgba(0,0,0,0.06), 0 4px 12px rgba(0,0,0,0.06);
+  --shadow-sheet: 0 -2px 12px rgba(0,0,0,0.08);
+}
+
+/* ---------- Type utility classes ---------- */
+.h-2xl { font-family: var(--font-serif); font-weight: 400; font-size: var(--headline-2xl-size); line-height: var(--headline-2xl-line); letter-spacing: -0.001em; color: var(--fg-primary); }
+.h-xl  { font-family: var(--font-serif); font-weight: 400; font-size: var(--headline-xl-size);  line-height: var(--headline-xl-line);  letter-spacing: -0.001em; color: var(--fg-primary); }
+.h-lg  { font-family: var(--font-serif); font-weight: 400; font-size: var(--headline-lg-size);  line-height: var(--headline-lg-line);  letter-spacing: -0.001em; color: var(--fg-primary); }
+.h-md  { font-family: var(--font-serif); font-weight: 400; font-size: var(--headline-md-size);  line-height: var(--headline-md-line);  letter-spacing: -0.001em; color: var(--fg-primary); }
+.h-sm  { font-family: var(--font-serif); font-weight: 400; font-size: var(--headline-sm-size);  line-height: var(--headline-sm-line);  letter-spacing: -0.001em; color: var(--fg-primary); }
+.h-xs  { font-family: var(--font-serif); font-weight: 400; font-size: var(--headline-xs-size);  line-height: var(--headline-xs-line);  letter-spacing: -0.001em; color: var(--fg-primary); }
+.h-2xs { font-family: var(--font-serif); font-weight: 500; font-size: var(--headline-2xs-size); line-height: var(--headline-2xs-line); letter-spacing: -0.001em; color: var(--fg-primary); }
+
+.p-xl { font-family: var(--font-sans); font-weight: 400; font-size: var(--paragraph-xl-size); line-height: var(--paragraph-xl-line); color: var(--fg-primary); }
+.p-lg { font-family: var(--font-sans); font-weight: 400; font-size: var(--paragraph-lg-size); line-height: var(--paragraph-lg-line); color: var(--fg-primary); }
+.p-md { font-family: var(--font-sans); font-weight: 400; font-size: var(--paragraph-md-size); line-height: var(--paragraph-md-line); color: var(--fg-primary); }
+.p-sm { font-family: var(--font-sans); font-weight: 400; font-size: var(--paragraph-sm-size); line-height: var(--paragraph-sm-line); color: var(--fg-primary); }
+.p-xs { font-family: var(--font-sans); font-weight: 400; font-size: var(--paragraph-xs-size); line-height: var(--paragraph-xs-line); color: var(--fg-primary); }
+
+.a-lg { font-family: var(--font-accent); font-weight: 500; font-size: var(--accent-lg-size); line-height: var(--accent-lg-line); letter-spacing: 0.01em; }
+.a-md { font-family: var(--font-accent); font-weight: 500; font-size: var(--accent-md-size); line-height: var(--accent-md-line); letter-spacing: 0.01em; }
+.a-sm { font-family: var(--font-accent); font-weight: 500; font-size: var(--accent-sm-size); line-height: var(--accent-sm-line); letter-spacing: 0.02em; text-transform: uppercase; }
+.a-xs { font-family: var(--font-accent); font-weight: 500; font-size: var(--accent-xs-size); line-height: var(--accent-xs-line); letter-spacing: 0.04em; text-transform: uppercase; }
+
+/* ---------- Semantic heading/body element defaults ---------- */
+h1 { font-family: var(--font-serif); font-weight: 400; font-size: var(--headline-lg-size); line-height: var(--headline-lg-line); letter-spacing: -0.001em; color: var(--fg-primary); margin: 0; }
+h2 { font-family: var(--font-serif); font-weight: 400; font-size: var(--headline-md-size); line-height: var(--headline-md-line); letter-spacing: -0.001em; color: var(--fg-primary); margin: 0; }
+h3 { font-family: var(--font-serif); font-weight: 400; font-size: var(--headline-sm-size); line-height: var(--headline-sm-line); letter-spacing: -0.001em; color: var(--fg-primary); margin: 0; }
+h4 { font-family: var(--font-serif); font-weight: 400; font-size: var(--headline-xs-size); line-height: var(--headline-xs-line); letter-spacing: -0.001em; color: var(--fg-primary); margin: 0; }
+h5 { font-family: var(--font-serif); font-weight: 500; font-size: var(--headline-2xs-size); line-height: var(--headline-2xs-line); letter-spacing: -0.001em; color: var(--fg-primary); margin: 0; }
+h6 { font-family: var(--font-sans); font-weight: 500; font-size: var(--paragraph-md-size); line-height: var(--paragraph-md-line); color: var(--fg-primary); margin: 0; }
+p  { font-family: var(--font-sans); font-weight: 400; font-size: var(--paragraph-md-size); line-height: var(--paragraph-md-line); color: var(--fg-primary); margin: 0; }
+small { font-family: var(--font-sans); font-size: var(--paragraph-sm-size); line-height: var(--paragraph-sm-line); color: var(--fg-tertiary); }
+a { color: var(--fg-link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.eyebrow {
+  font-family: var(--font-accent); font-weight: 500;
+  font-size: var(--accent-sm-size); line-height: var(--accent-sm-line);
+  letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--fg-secondary);
+}
